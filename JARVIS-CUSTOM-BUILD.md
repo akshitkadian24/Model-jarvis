@@ -14,3 +14,5 @@ codexwith-raj-sudorm/Model-jarvis (MIT).
 ## Build
 Every push to `main` builds the debug APK in GitHub Actions
 (`jarvis-debug-apk` artifact).
+
+CI trigger: re-push to verify Actions is live (2026-12-07).
