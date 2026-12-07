@@ -16,3 +16,4 @@ Every push to `main` builds the debug APK in GitHub Actions
 (`jarvis-debug-apk` artifact).
 
 <!-- trigger: post-Actions-verify push, 2026-12-07 15:45 IST -->
+<!-- trigger: post-policy-save push, 2026-12-07 16:00 IST -->
