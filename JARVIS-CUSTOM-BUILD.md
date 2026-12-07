@@ -15,4 +15,4 @@ codexwith-raj-sudorm/Model-jarvis (MIT).
 Every push to `main` builds the debug APK in GitHub Actions
 (`jarvis-debug-apk` artifact).
 
-CI trigger: re-push to verify Actions is live (2026-12-07).
+<!-- trigger: post-Actions-verify push, 2026-12-07 15:45 IST -->
